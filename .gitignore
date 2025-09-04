@@ -1,0 +1,7 @@
+so employee status ,me/node_modules
+
+.env
+# Analysis scripts and exports
+scripts/
+exports/
+node_modules
